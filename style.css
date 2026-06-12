@@ -1,0 +1,59 @@
+body 
+{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    background: #111;
+    font-family: sans-serif;
+    color: #eee;
+}
+
+#menu 
+{
+    width: 260px;
+    min-width: 260px;
+    height: 100vh;
+    background: #222;
+    padding: 15px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+#menu h2 
+{
+    margin-top: 0;
+    font-size: 18px;
+    text-align: center;
+}
+
+#menu label 
+{
+    display: block;
+    margin-top: 10px;
+}
+
+#menu input[type=range] 
+{
+    width: 100%;
+}
+
+#canvas-container 
+{
+    flex: 1;
+    height: 100vh;
+    background: #000;
+}
+
+#addPointBtn, #deletePointBtn
+{
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background: #444;
+    border: none;
+    color: #eee;
+    font-size: 16px;
+    cursor: pointer;
+}
